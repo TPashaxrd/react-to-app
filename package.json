@@ -1,0 +1,31 @@
+{
+  "name": "ToprakApp",
+  "version": "1.0.0",
+  "description": "React + Electron uygulaması",
+  "author": "Toprak",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.toprak.app",
+    "productName": "ToprakApp",
+    "directories": {
+      "buildResources": "assets",
+      "output": "build"
+    },
+    "files": [
+      "main.js",
+      "frontend/dist/**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    }
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^26.0.0"
+  }
+}
